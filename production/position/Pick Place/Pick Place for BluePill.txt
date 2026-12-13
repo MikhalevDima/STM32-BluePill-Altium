@@ -1,0 +1,53 @@
+Altium Designer Pick and Place Locations
+C:\Users\mikha\Documents\GitHub\STM32-BluePill-Altium\production\position\Pick Place\Pick Place for BluePill.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       13.12.26
+Time:       11:20
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mil
+
+Designator Comment          Layer    Footprint      Center-X(mil) Center-Y(mil) Rotation Description                                                                                    
+X2         32.768K          TopLayer XTAL_3215-2    1161.417      895.669       0        "Crystal SMD 3215"                                                                             
+X1         8MHz             TopLayer XTAL_3215-2    826.772       895.669       0        "Crystal SMD 3215"                                                                             
+U2         TPS7A2033PDBVR   TopLayer SOT-23-5       1702.756      662.402       180      "3.3V 300mA, Ultra-Low-Noise, Low-IQ, High PSRR LDO"                                           
+U1         STM32F103C8T6    TopLayer LQFP-48        1082.677      492.126       270      "ARMA® CortexA®-M3 STM32F1 Microcontroller IC 32-Bit 72MHz 64KB (64K x 8) FLASH 48-LQFP (7x7)" 
+SW2        "Tactile Switch" TopLayer PTS815         393.701       830.709       0        "Tactile Switches Tact Switch, 12 VDC, 50 mA, 4.2x3.2, 2.5mm H, 180gf, J leadspp SPST"         
+SW1        "Tactile Switch" TopLayer PTS815         393.701       433.071       180      "Tactile Switches Tact Switch, 12 VDC, 50 mA, 4.2x3.2, 2.5mm H, 180gf, J leadspp SPST"         
+R11        510R             TopLayer RES_0603       1726.378      507.874       180      "Resistor SMD 0603"                                                                            
+R10        1.5K             TopLayer RES_0603       2224.409      275.591       180      "Resistor SMD 0603"                                                                            
+R9         1.5K             TopLayer RES_0603       2224.409      885.827       180      "Resistor SMD 0603"                                                                            
+R8         20R              TopLayer RES_0603       1917.323      375.984       270      "Resistor SMD 0603"                                                                            
+R7         20R              TopLayer RES_0603       1986.220      375.984       270      "Resistor SMD 0603"                                                                            
+R6         1.5K             TopLayer RES_0603       1846.457      375.984       90       "Resistor SMD 0603"                                                                            
+R5         1M               TopLayer RES_0603       826.772       807.087       0        "Resistor SMD 0603"                                                                            
+R4         510R             TopLayer RES_0603       1732.283      836.614       180      "Resistor SMD 0603"                                                                            
+R3         10K              TopLayer RES_0603       748.032       413.386       0        "Resistor SMD 0603"                                                                            
+R2         100K             TopLayer RES_0603       551.181       444.882       270      "Resistor SMD 0603"                                                                            
+R1         100K             TopLayer RES_0603       620.079       820.866       270      "Resistor SMD 0603"                                                                            
+P3         "Header 20"      TopLayer HDR1X20        1170.472      1072.835      180      "Header, 20-Pin"                                                                               
+P2         "Header 20"      TopLayer HDR1X20        1170.472      118.110       180      "Header, 20-Pin"                                                                               
+P1         SWD              TopLayer HDR1X4H        127.953       638.976       270      "Header, 4-Pin, Right Angle"                                                                   
+J1         USB4510-03-1-A   TopLayer USB4510-03-1-A 2172.244      580.709       90       "USB Connector Type C SMT Mid-Mount 16 Pin"                                                    
+FB1        50R              TopLayer FB_0603        669.291       649.606       270      "Ferrite Bead SMD 0603"                                                                        
+D3         GREEN            TopLayer LED_0603_GREEN 1726.378      429.134       0        "LED 0603 GREEN SMD"                                                                           
+D2         ""               TopLayer SOD-323        1958.661      698.819       180      "Diode Schottky SMD SOD-323"                                                                   
+D1         GREEN            TopLayer LED_0603_GREEN 1732.284      915.354       0        "LED 0603 GREEN SMD"                                                                           
+C15        104              TopLayer CAP_0603       807.087       649.606       90       "Capacitor SMD 0603 10V"                                                                       
+C14        104              TopLayer CAP_0603       738.189       649.606       90       "Capacitor SMD 0603 10V"                                                                       
+C13        104              TopLayer CAP_0603       600.394       649.606       90       "Capacitor SMD 0603 10V"                                                                       
+C12        104              TopLayer CAP_0603       531.496       649.606       90       "Capacitor SMD 0603 10V"                                                                       
+C11        104              TopLayer CAP_0603       1590.551      688.976       90       "Capacitor SMD 0603 10V 0.1uF"                                                                 
+C10        106              TopLayer CAP_0805       1507.874      665.354       90       "Capacitor SMD 0805 10V 10uF"                                                                  
+C9         104              TopLayer CAP_0603       1840.551      649.606       270      "Capacitor SMD 0603 10V 0.1uF"                                                                 
+C8         104              TopLayer CAP_0805       1929.134      570.866       90       "Capacitor SMD 0805 10V"                                                                       
+C7         20pF             TopLayer CAP_0603       1043.307      905.512       90       "Capacitor SMD 0603 10V"                                                                       
+C6         20pF             TopLayer CAP_0603       710.630       905.512       270      "Capacitor SMD 0603 10V"                                                                       
+C5         20pF             TopLayer CAP_0603       946.850       905.512       270      "Capacitor SMD 0603 10V"                                                                       
+C4         20pF             TopLayer CAP_0603       1279.528      905.512       90       "Capacitor SMD 0603 10V"                                                                       
+C3         104              TopLayer CAP_0603       157.480       905.512       180      "Capacitor SMD 0603 10V"                                                                       
+C2         107              TopLayer CAP_0603       551.181       820.866       90       "Capacitor SMD 0603 10V 100nF"                                                                 
+C1         107              TopLayer CAP_0603       620.079       444.882       270      "Capacitor SMD 0603 10V 100nF"                                                                 
